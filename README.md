@@ -1,16 +1,20 @@
-## Hi there 👋
+#Hello World!!😁
+I'm Rafin Uz Zaman from Bangladesh 
 
-<!--
-**rafinzaman9/rafinzaman9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Botany student at Dhaka Central University (Kabi Nazrul campus)  
+💻 Learning Web Development  
+🚀 Currently learning HTML, CSS & JavaScript
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript (learning)
+- Video editing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+I want to become a skilled web developer and build useful projects.
+
+## Connect with me
+GitHub: https://github.com/rafinzaman9
+Facebook: https://www.facebook.com/9.Rafin.Uz.Zaman
+Twitter: https://x.com/Rafin_Uz_Zaman
